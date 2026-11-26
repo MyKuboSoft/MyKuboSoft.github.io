@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-11-26",
+  "notice": {
+    "flag_icon": "🚩",
+    "text_ja": "AI燃費計/AI-Meter 正式リリース準備中！新機能や更新情報はここでお知らせします...",
+    "text_en": "AI-Meter official release in progress! New updates will be announced here...",
+    "link_url": "https://mykubosoft.github.io/"
+  },
+  "latest_app": {
+    "version": "0.9.65",
+    "download_url": "https://mykubosoft.github.io/",
+    "mandatory_update": false
+  }
+}
